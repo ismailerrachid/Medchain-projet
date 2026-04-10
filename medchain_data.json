@@ -1,0 +1,26 @@
+[
+  {
+    "index": 0,
+    "horodatage": "2026-04-10 22:49:40.262604",
+    "donnees": {
+      "message": "Bloc Genèse MedChain — Dossiers Médicaux Sécurisés"
+    },
+    "hash_precedent": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "826460152fa576ae617126878aff5d595d77ed3f2747e450404efd3925674341"
+  },
+  {
+    "index": 1,
+    "horodatage": "2026-04-10 22:52:10.862524",
+    "donnees": {
+      "nom": "Mohamed alami",
+      "date_naissance": "15/03/1990",
+      "groupe_sanguin": "A+",
+      "medecin": "Dr.bennani",
+      "diagnostic": "hypertension",
+      "traitement": "doliprane",
+      "notes": "allergique wa7d shwiya"
+    },
+    "hash_precedent": "826460152fa576ae617126878aff5d595d77ed3f2747e450404efd3925674341",
+    "hash": "d3cec68e9bc78db051718dbaf93d0f54b97205f18b2a145f6f254d34d726846b"
+  }
+]
